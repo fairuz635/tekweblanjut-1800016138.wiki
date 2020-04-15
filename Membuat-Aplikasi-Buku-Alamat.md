@@ -26,3 +26,44 @@
 10. Menambahkan modul komponen Button pada app.module.ts
 ![image](https://user-images.githubusercontent.com/62319813/79319869-1a541880-7f33-11ea-861b-55e55aa4ac07.png)
 
+11. Tambahkan button pada app.component.html didalam Toolbar
+![image](https://user-images.githubusercontent.com/62319813/79320120-74ed7480-7f33-11ea-9af5-5df776fb5e14.png)
+
+12. Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
+![image](https://user-images.githubusercontent.com/62319813/79320252-b9791000-7f33-11ea-97e7-de2a00d1b33a.png)
+
+13. Membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets. Oleh sebab itu Anda perlu menambahkan gambar dengan nama avatar.png agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
+![image](https://user-images.githubusercontent.com/62319813/79320352-e75e5480-7f33-11ea-875f-228a6614574b.png)
+
+14. Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
+![image](https://user-images.githubusercontent.com/62319813/79320405-fe04ab80-7f33-11ea-8572-7c3feed35432.png)
+
+15. Kemudian membuat list menu. Tambahkan kode pada bagian berikut ini Pada app.module.ts.
+![image](https://user-images.githubusercontent.com/62319813/79320615-48862800-7f34-11ea-9916-deecfb25ec8b.png)
+
+16. Tuliskan juga pada app.component.html
+![image](https://user-images.githubusercontent.com/62319813/79320697-6a7faa80-7f34-11ea-9b36-9f13354556cc.png)
+
+17. Kemudian menambahkan dialog. Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
+![image](https://user-images.githubusercontent.com/62319813/79320857-a74ba180-7f34-11ea-9299-5ed622078b83.png)
+
+18. Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut. " ng generate component tambah-alamat"
+
+19. Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut adalah:
+![image](https://user-images.githubusercontent.com/62319813/79321394-7cae1880-7f35-11ea-8050-8fae98c65e80.png)
+
+20. Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts.
+![image](https://user-images.githubusercontent.com/62319813/79321522-b4b55b80-7f35-11ea-82f1-95ca01906d5d.png)
+
+21. Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut:
+![image](https://user-images.githubusercontent.com/62319813/79321754-05c54f80-7f36-11ea-8c51-8a2b59ea2ba5.png)
+
+22. Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
+![image](https://user-images.githubusercontent.com/62319813/79321909-3f965600-7f36-11ea-80d1-a9473a69b863.png)
+
+23. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html.
+![image](https://user-images.githubusercontent.com/62319813/79322109-90a64a00-7f36-11ea-8f90-55a1edc59a45.png)
+
+24. 
+
+
