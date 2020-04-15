@@ -64,6 +64,29 @@
 23. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html.
 ![image](https://user-images.githubusercontent.com/62319813/79322109-90a64a00-7f36-11ea-8f90-55a1edc59a45.png)
 
-24. 
+24. Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal :  ng generate component detail-alamat
+
+25. Tambahkan kode HTML berikut ini pada detail-alamat.component.html:
+![image](https://user-images.githubusercontent.com/62319813/79328346-14186900-7f40-11ea-894a-c265df47c63e.png)
+
+26. Tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog.
+![image](https://user-images.githubusercontent.com/62319813/79328519-5f327c00-7f40-11ea-8f9f-74a11b8c3146.png)
+
+27. Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
+![image](https://user-images.githubusercontent.com/62319813/79328644-96089200-7f40-11ea-8e08-f3dd249b5805.png)
+
+28. membuat komponen dialog-konfirmasi menggunakan perintah berikut ini. Perintah ini adalah shortcut untuk membuat komponen baru pada Angular.
+ ng g c dialog-konfirmasi
+
+29. Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
+![image](https://user-images.githubusercontent.com/62319813/79328861-eb44a380-7f40-11ea-9496-2e1165a47194.png)
+
+30. tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
+![image](https://user-images.githubusercontent.com/62319813/79328909-04e5eb00-7f41-11ea-89d0-cd14be6e7856.png)
+
+31. menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!.
+![image](https://user-images.githubusercontent.com/62319813/79329017-352d8980-7f41-11ea-99ff-30bcbd73e649.png)
+
+32. 
 
 
